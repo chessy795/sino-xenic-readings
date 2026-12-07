@@ -1,0 +1,3652 @@
+{
+"Guangzhou>Korean:rime": [
+{
+"source": "ou",
+"target": "o",
+"right": 95,
+"n": 112
+},
+{
+"source": "ɪŋ",
+"target": "yeong",
+"right": 49,
+"n": 108
+},
+{
+"source": "au",
+"target": "u",
+"right": 82,
+"n": 106
+},
+{
+"source": "uŋ",
+"target": "ong",
+"right": 70,
+"n": 98
+},
+{
+"source": "i",
+"target": "i",
+"right": 46,
+"n": 91
+},
+{
+"source": "in",
+"target": "eon",
+"right": 39,
+"n": 81
+},
+{
+"source": "an",
+"target": "in",
+"right": 34,
+"n": 72
+},
+{
+"source": "yn",
+"target": "won",
+"right": 20,
+"n": 71
+},
+{
+"source": "ɔŋ",
+"target": "ang",
+"right": 64,
+"n": 70
+},
+{
+"source": "ai",
+"target": "e",
+"right": 22,
+"n": 69
+},
+{
+"source": "ei",
+"target": "i",
+"right": 64,
+"n": 67
+},
+{
+"source": "iu",
+"target": "yo",
+"right": 31,
+"n": 63
+},
+{
+"source": "œy",
+"target": "u",
+"right": 19,
+"n": 63
+},
+{
+"source": "œŋ",
+"target": "ang",
+"right": 44,
+"n": 61
+},
+{
+"source": "a:n",
+"target": "an",
+"right": 48,
+"n": 60
+},
+{
+"source": "uk",
+"target": "ok",
+"right": 34,
+"n": 55
+},
+{
+"source": "ɔ",
+"target": "a",
+"right": 29,
+"n": 52
+},
+{
+"source": "a",
+"target": "a",
+"right": 42,
+"n": 50
+},
+{
+"source": "a:u",
+"target": "o",
+"right": 24,
+"n": 44
+},
+{
+"source": "ɪk",
+"target": "eok",
+"right": 18,
+"n": 43
+},
+{
+"source": "y",
+"target": "u",
+"right": 22,
+"n": 37
+},
+{
+"source": "a:i",
+"target": "ae",
+"right": 23,
+"n": 37
+},
+{
+"source": "ɔi",
+"target": "ae",
+"right": 34,
+"n": 36
+},
+{
+"source": "im",
+"target": "eom",
+"right": 21,
+"n": 36
+},
+{
+"source": "a:m",
+"target": "am",
+"right": 34,
+"n": 35
+},
+{
+"source": "am",
+"target": "im",
+"right": 15,
+"n": 32
+},
+{
+"source": "u",
+"target": "u",
+"right": 17,
+"n": 32
+},
+{
+"source": "uai",
+"target": "wi",
+"right": 14,
+"n": 31
+},
+{
+"source": "œn",
+"target": "un",
+"right": 12,
+"n": 31
+},
+{
+"source": "at",
+"target": "il",
+"right": 15,
+"n": 28
+},
+{
+"source": "it",
+"target": "eol",
+"right": 14,
+"n": 27
+},
+{
+"source": "ɔk",
+"target": "ak",
+"right": 23,
+"n": 26
+},
+{
+"source": "aŋ",
+"target": "eung",
+"right": 14,
+"n": 26
+},
+{
+"source": "un",
+"target": "an",
+"right": 11,
+"n": 24
+},
+{
+"source": "uan",
+"target": "on",
+"right": 10,
+"n": 23
+},
+{
+"source": "ui",
+"target": "ae",
+"right": 17,
+"n": 23
+},
+{
+"source": "ɛ",
+"target": "a",
+"right": 18,
+"n": 22
+},
+{
+"source": "a:k",
+"target": "aek",
+"right": 12,
+"n": 22
+},
+{
+"source": "ak",
+"target": "euk",
+"right": 9,
+"n": 18
+},
+{
+"source": "ap",
+"target": "eup",
+"right": 9,
+"n": 17
+},
+{
+"source": "a:ŋ",
+"target": "aeng",
+"right": 11,
+"n": 17
+},
+{
+"source": "ɔn",
+"target": "an",
+"right": 17,
+"n": 17
+},
+{
+"source": "a:t",
+"target": "al",
+"right": 13,
+"n": 16
+},
+{
+"source": "œk",
+"target": "ak",
+"right": 8,
+"n": 15
+},
+{
+"source": "a:p",
+"target": "ap",
+"right": 12,
+"n": 15
+},
+{
+"source": "ip",
+"target": "eop",
+"right": 7,
+"n": 12
+},
+{
+"source": "uɔŋ",
+"target": "wang",
+"right": 10,
+"n": 10
+},
+{
+"source": "ua:n",
+"target": "wan",
+"right": 8,
+"n": 10
+},
+{
+"source": "yt",
+"target": "yeol",
+"right": 4,
+"n": 9
+},
+{
+"source": "uu",
+"target": "o",
+"right": 9,
+"n": 9
+},
+{
+"source": "ua",
+"target": "wa",
+"right": 7,
+"n": 8
+},
+{
+"source": "ut",
+"target": "al",
+"right": 5,
+"n": 8
+},
+{
+"source": "œt",
+"target": "yul",
+"right": 3,
+"n": 7
+},
+{
+"source": "uɔ",
+"target": "wa",
+"right": 7,
+"n": 7
+},
+{
+"source": "ua:i",
+"target": "oe",
+"right": 5,
+"n": 6
+},
+{
+"source": "ɛk",
+"target": "eok",
+"right": 3,
+"n": 6
+},
+{
+"source": "ŋ",
+"target": "o",
+"right": 5,
+"n": 5
+},
+{
+"source": "uun",
+"target": "wan",
+"right": 5,
+"n": 5
+},
+{
+"source": "uat",
+"target": "ul",
+"right": 2,
+"n": 5
+},
+{
+"source": "ɛŋ",
+"target": "yeong",
+"right": 3,
+"n": 5
+},
+{
+"source": "uɔk",
+"target": "wak",
+"right": 2,
+"n": 4
+},
+{
+"source": "ua:t",
+"target": "wal",
+"right": 2,
+"n": 3
+},
+{
+"source": "uaŋ",
+"target": "oeng",
+"right": 2,
+"n": 3
+},
+{
+"source": "ɔt",
+"target": "al",
+"right": 2,
+"n": 2
+},
+{
+"source": "uui",
+"target": "oe",
+"right": 2,
+"n": 2
+},
+{
+"source": "uɪŋ",
+"target": "yeong",
+"right": 2,
+"n": 2
+},
+{
+"source": "ua:k",
+"target": "wa",
+"right": 1,
+"n": 1
+},
+{
+"source": "uak",
+"target": "ok",
+"right": 1,
+"n": 1
+},
+{
+"source": "ua:ŋ",
+"target": "oeng",
+"right": 1,
+"n": 1
+},
+{
+"source": "uut",
+"target": "wal",
+"right": 1,
+"n": 1
+},
+{
+"source": "iŋ",
+"target": "ing",
+"right": 1,
+"n": 1
+},
+{
+"source": "o",
+"target": "a",
+"right": 1,
+"n": 1
+},
+{
+"source": "œ",
+"target": "wa",
+"right": 1,
+"n": 1
+}
+],
+"Guangzhou>Korean:onset": [
+{
+"source": "ʧ",
+"target": "j",
+"right": 195,
+"n": 270
+},
+{
+"source": "k",
+"target": "g",
+"right": 209,
+"n": 222
+},
+{
+"source": "ʃ",
+"target": "s",
+"right": 200,
+"n": 211
+},
+{
+"source": "j",
+"target": "",
+"right": 163,
+"n": 180
+},
+{
+"source": "ʧʰ",
+"target": "ch",
+"right": 95,
+"n": 180
+},
+{
+"source": "h",
+"target": "h",
+"right": 84,
+"n": 134
+},
+{
+"source": "l",
+"target": "r",
+"right": 128,
+"n": 131
+},
+{
+"source": "t",
+"target": "d",
+"right": 68,
+"n": 112
+},
+{
+"source": "f",
+"target": "b",
+"right": 71,
+"n": 112
+},
+{
+"source": "",
+"target": "",
+"right": 61,
+"n": 110
+},
+{
+"source": "m",
+"target": "m",
+"right": 107,
+"n": 109
+},
+{
+"source": "p",
+"target": "b",
+"right": 65,
+"n": 108
+},
+{
+"source": "tʰ",
+"target": "t",
+"right": 38,
+"n": 100
+},
+{
+"source": "pʰ",
+"target": "b",
+"right": 39,
+"n": 77
+},
+{
+"source": "kʰ",
+"target": "g",
+"right": 58,
+"n": 66
+},
+{
+"source": "n",
+"target": "n",
+"right": 36,
+"n": 39
+},
+{
+"source": "ŋ",
+"target": "",
+"right": 32,
+"n": 34
+},
+{
+"source": "s",
+"target": "s",
+"right": 14,
+"n": 15
+},
+{
+"source": "ʦʰ",
+"target": "ch",
+"right": 3,
+"n": 3
+},
+{
+"source": "ʦ",
+"target": "j",
+"right": 1,
+"n": 1
+}
+],
+"Beijing>Korean:rime": [
+{
+"source": "u",
+"target": "o",
+"right": 75,
+"n": 181
+},
+{
+"source": "i",
+"target": "i",
+"right": 60,
+"n": 176
+},
+{
+"source": "ian",
+"target": "yeon",
+"right": 41,
+"n": 127
+},
+{
+"source": "an",
+"target": "an",
+"right": 61,
+"n": 122
+},
+{
+"source": "au",
+"target": "o",
+"right": 86,
+"n": 108
+},
+{
+"source": "iŋ",
+"target": "yeong",
+"right": 50,
+"n": 88
+},
+{
+"source": "əŋ",
+"target": "eung",
+"right": 20,
+"n": 78
+},
+{
+"source": "aŋ",
+"target": "ang",
+"right": 72,
+"n": 77
+},
+{
+"source": "uŋ",
+"target": "ong",
+"right": 56,
+"n": 76
+},
+{
+"source": "ai",
+"target": "ae",
+"right": 56,
+"n": 73
+},
+{
+"source": "ʅ",
+"target": "i",
+"right": 38,
+"n": 72
+},
+{
+"source": "iau",
+"target": "yo",
+"right": 41,
+"n": 69
+},
+{
+"source": "uei",
+"target": "wi",
+"right": 23,
+"n": 68
+},
+{
+"source": "ɤ",
+"target": "a",
+"right": 18,
+"n": 65
+},
+{
+"source": "ou",
+"target": "u",
+"right": 54,
+"n": 64
+},
+{
+"source": "ən",
+"target": "in",
+"right": 23,
+"n": 63
+},
+{
+"source": "y",
+"target": "eo",
+"right": 16,
+"n": 59
+},
+{
+"source": "a",
+"target": "a",
+"right": 22,
+"n": 55
+},
+{
+"source": "ie",
+"target": "yeol",
+"right": 10,
+"n": 52
+},
+{
+"source": "uo",
+"target": "a",
+"right": 13,
+"n": 52
+},
+{
+"source": "uan",
+"target": "wan",
+"right": 24,
+"n": 48
+},
+{
+"source": "in",
+"target": "in",
+"right": 21,
+"n": 46
+},
+{
+"source": "ei",
+"target": "ae",
+"right": 16,
+"n": 44
+},
+{
+"source": "iou",
+"target": "u",
+"right": 24,
+"n": 41
+},
+{
+"source": "iaŋ",
+"target": "ang",
+"right": 24,
+"n": 40
+},
+{
+"source": "uən",
+"target": "on",
+"right": 21,
+"n": 38
+},
+{
+"source": "yan",
+"target": "won",
+"right": 20,
+"n": 32
+},
+{
+"source": "ia",
+"target": "a",
+"right": 22,
+"n": 31
+},
+{
+"source": "ɿ",
+"target": "a",
+"right": 29,
+"n": 29
+},
+{
+"source": "o",
+"target": "a",
+"right": 9,
+"n": 28
+},
+{
+"source": "uaŋ",
+"target": "wang",
+"right": 14,
+"n": 27
+},
+{
+"source": "yn",
+"target": "un",
+"right": 11,
+"n": 20
+},
+{
+"source": "ua",
+"target": "wa",
+"right": 11,
+"n": 18
+},
+{
+"source": "ye",
+"target": "ak",
+"right": 5,
+"n": 16
+},
+{
+"source": "uai",
+"target": "oe",
+"right": 10,
+"n": 14
+},
+{
+"source": "yŋ",
+"target": "yeong",
+"right": 3,
+"n": 11
+},
+{
+"source": "ɚ",
+"target": "i",
+"right": 3,
+"n": 4
+},
+{
+"source": "uəŋ",
+"target": "ong",
+"right": 2,
+"n": 2
+}
+],
+"Beijing>Korean:onset": [
+{
+"source": "",
+"target": "",
+"right": 221,
+"n": 254
+},
+{
+"source": "ʨ",
+"target": "g",
+"right": 135,
+"n": 188
+},
+{
+"source": "tʂ",
+"target": "j",
+"right": 110,
+"n": 145
+},
+{
+"source": "l",
+"target": "r",
+"right": 128,
+"n": 131
+},
+{
+"source": "ɕ",
+"target": "h",
+"right": 58,
+"n": 124
+},
+{
+"source": "ʂ",
+"target": "s",
+"right": 113,
+"n": 122
+},
+{
+"source": "t",
+"target": "d",
+"right": 68,
+"n": 112
+},
+{
+"source": "p",
+"target": "b",
+"right": 66,
+"n": 111
+},
+{
+"source": "x",
+"target": "h",
+"right": 93,
+"n": 99
+},
+{
+"source": "tʰ",
+"target": "t",
+"right": 39,
+"n": 99
+},
+{
+"source": "k",
+"target": "g",
+"right": 85,
+"n": 92
+},
+{
+"source": "m",
+"target": "m",
+"right": 87,
+"n": 90
+},
+{
+"source": "ʨʰ",
+"target": "g",
+"right": 47,
+"n": 88
+},
+{
+"source": "tʂʰ",
+"target": "ch",
+"right": 38,
+"n": 82
+},
+{
+"source": "f",
+"target": "b",
+"right": 71,
+"n": 80
+},
+{
+"source": "pʰ",
+"target": "b",
+"right": 37,
+"n": 73
+},
+{
+"source": "ʦ",
+"target": "j",
+"right": 51,
+"n": 64
+},
+{
+"source": "kʰ",
+"target": "g",
+"right": 54,
+"n": 62
+},
+{
+"source": "s",
+"target": "s",
+"right": 54,
+"n": 57
+},
+{
+"source": "ʦʰ",
+"target": "ch",
+"right": 26,
+"n": 47
+},
+{
+"source": "n",
+"target": "n",
+"right": 35,
+"n": 42
+},
+{
+"source": "ʐ",
+"target": "",
+"right": 31,
+"n": 31
+},
+{
+"source": "tʂʰu",
+"target": "ch",
+"right": 11,
+"n": 21
+}
+],
+"Guangzhou>Go-on:rime": [
+{
+"source": "ou",
+"target": "ou",
+"right": 53,
+"n": 112
+},
+{
+"source": "ɪŋ",
+"target": "ou",
+"right": 108,
+"n": 108
+},
+{
+"source": "au",
+"target": "u",
+"right": 92,
+"n": 106
+},
+{
+"source": "uŋ",
+"target": "u",
+"right": 58,
+"n": 98
+},
+{
+"source": "i",
+"target": "i",
+"right": 86,
+"n": 91
+},
+{
+"source": "in",
+"target": "en",
+"right": 73,
+"n": 81
+},
+{
+"source": "an",
+"target": "in",
+"right": 33,
+"n": 72
+},
+{
+"source": "yn",
+"target": "en",
+"right": 34,
+"n": 71
+},
+{
+"source": "ɔŋ",
+"target": "ou",
+"right": 69,
+"n": 70
+},
+{
+"source": "ai",
+"target": "ai",
+"right": 42,
+"n": 69
+},
+{
+"source": "ei",
+"target": "i",
+"right": 51,
+"n": 67
+},
+{
+"source": "iu",
+"target": "ou",
+"right": 62,
+"n": 63
+},
+{
+"source": "œy",
+"target": "ui",
+"right": 21,
+"n": 63
+},
+{
+"source": "œŋ",
+"target": "ou",
+"right": 61,
+"n": 61
+},
+{
+"source": "a:n",
+"target": "en",
+"right": 25,
+"n": 60
+},
+{
+"source": "uk",
+"target": "oku",
+"right": 34,
+"n": 55
+},
+{
+"source": "ɔ",
+"target": "a",
+"right": 40,
+"n": 52
+},
+{
+"source": "a",
+"target": "e",
+"right": 31,
+"n": 50
+},
+{
+"source": "a:u",
+"target": "ou",
+"right": 40,
+"n": 44
+},
+{
+"source": "ɪk",
+"target": "aku",
+"right": 28,
+"n": 43
+},
+{
+"source": "y",
+"target": "u",
+"right": 18,
+"n": 37
+},
+{
+"source": "a:i",
+"target": "e",
+"right": 26,
+"n": 37
+},
+{
+"source": "ɔi",
+"target": "ai",
+"right": 30,
+"n": 36
+},
+{
+"source": "im",
+"target": "en",
+"right": 31,
+"n": 36
+},
+{
+"source": "a:m",
+"target": "an",
+"right": 15,
+"n": 35
+},
+{
+"source": "am",
+"target": "in",
+"right": 16,
+"n": 32
+},
+{
+"source": "u",
+"target": "u",
+"right": 30,
+"n": 32
+},
+{
+"source": "uai",
+"target": "i",
+"right": 22,
+"n": 31
+},
+{
+"source": "œn",
+"target": "in",
+"right": 13,
+"n": 31
+},
+{
+"source": "at",
+"target": "iti",
+"right": 13,
+"n": 28
+},
+{
+"source": "it",
+"target": "eti",
+"right": 20,
+"n": 27
+},
+{
+"source": "ɔk",
+"target": "aku",
+"right": 20,
+"n": 26
+},
+{
+"source": "aŋ",
+"target": "ou",
+"right": 25,
+"n": 26
+},
+{
+"source": "un",
+"target": "an",
+"right": 20,
+"n": 24
+},
+{
+"source": "uan",
+"target": "on",
+"right": 11,
+"n": 23
+},
+{
+"source": "ui",
+"target": "e",
+"right": 14,
+"n": 23
+},
+{
+"source": "ɛ",
+"target": "a",
+"right": 20,
+"n": 22
+},
+{
+"source": "a:k",
+"target": "aku",
+"right": 21,
+"n": 22
+},
+{
+"source": "ak",
+"target": "oku",
+"right": 13,
+"n": 18
+},
+{
+"source": "ap",
+"target": "ou",
+"right": 9,
+"n": 17
+},
+{
+"source": "a:ŋ",
+"target": "ou",
+"right": 16,
+"n": 17
+},
+{
+"source": "ɔn",
+"target": "an",
+"right": 17,
+"n": 17
+},
+{
+"source": "a:t",
+"target": "eti",
+"right": 6,
+"n": 16
+},
+{
+"source": "œk",
+"target": "aku",
+"right": 14,
+"n": 15
+},
+{
+"source": "a:p",
+"target": "ou",
+"right": 13,
+"n": 15
+},
+{
+"source": "ip",
+"target": "ou",
+"right": 11,
+"n": 12
+},
+{
+"source": "uɔŋ",
+"target": "ou",
+"right": 10,
+"n": 10
+},
+{
+"source": "ua:n",
+"target": "en",
+"right": 8,
+"n": 10
+},
+{
+"source": "yt",
+"target": "eti",
+"right": 5,
+"n": 9
+},
+{
+"source": "uu",
+"target": "u",
+"right": 6,
+"n": 9
+},
+{
+"source": "ua",
+"target": "e",
+"right": 7,
+"n": 8
+},
+{
+"source": "ut",
+"target": "ati",
+"right": 4,
+"n": 8
+},
+{
+"source": "œt",
+"target": "iti",
+"right": 3,
+"n": 7
+},
+{
+"source": "uɔ",
+"target": "a",
+"right": 7,
+"n": 7
+},
+{
+"source": "ua:i",
+"target": "e",
+"right": 6,
+"n": 6
+},
+{
+"source": "ɛk",
+"target": "aku",
+"right": 5,
+"n": 6
+},
+{
+"source": "ŋ",
+"target": "u",
+"right": 3,
+"n": 5
+},
+{
+"source": "uun",
+"target": "an",
+"right": 5,
+"n": 5
+},
+{
+"source": "uat",
+"target": "oti",
+"right": 2,
+"n": 5
+},
+{
+"source": "ɛŋ",
+"target": "ou",
+"right": 5,
+"n": 5
+},
+{
+"source": "uɔk",
+"target": "aku",
+"right": 3,
+"n": 4
+},
+{
+"source": "ua:t",
+"target": "eti",
+"right": 3,
+"n": 3
+},
+{
+"source": "uaŋ",
+"target": "ou",
+"right": 2,
+"n": 3
+},
+{
+"source": "ɔt",
+"target": "ati",
+"right": 2,
+"n": 2
+},
+{
+"source": "uui",
+"target": "e",
+"right": 2,
+"n": 2
+},
+{
+"source": "uɪŋ",
+"target": "ou",
+"right": 2,
+"n": 2
+},
+{
+"source": "ua:k",
+"target": "e",
+"right": 1,
+"n": 1
+},
+{
+"source": "uak",
+"target": "aku",
+"right": 1,
+"n": 1
+},
+{
+"source": "ua:ŋ",
+"target": "ou",
+"right": 1,
+"n": 1
+},
+{
+"source": "uut",
+"target": "ati",
+"right": 1,
+"n": 1
+},
+{
+"source": "iŋ",
+"target": "ou",
+"right": 1,
+"n": 1
+},
+{
+"source": "o",
+"target": "a",
+"right": 1,
+"n": 1
+},
+{
+"source": "œ",
+"target": "e",
+"right": 1,
+"n": 1
+}
+],
+"Guangzhou>Go-on:onset": [
+{
+"source": "ʧ",
+"target": "s",
+"right": 101,
+"n": 270
+},
+{
+"source": "k",
+"target": "k",
+"right": 163,
+"n": 222
+},
+{
+"source": "ʃ",
+"target": "s",
+"right": 95,
+"n": 211
+},
+{
+"source": "j",
+"target": "",
+"right": 62,
+"n": 180
+},
+{
+"source": "ʧʰ",
+"target": "s",
+"right": 68,
+"n": 180
+},
+{
+"source": "h",
+"target": "k",
+"right": 67,
+"n": 134
+},
+{
+"source": "l",
+"target": "r",
+"right": 109,
+"n": 131
+},
+{
+"source": "t",
+"target": "t",
+"right": 46,
+"n": 112
+},
+{
+"source": "f",
+"target": "h",
+"right": 48,
+"n": 112
+},
+{
+"source": "",
+"target": "",
+"right": 60,
+"n": 110
+},
+{
+"source": "m",
+"target": "m",
+"right": 89,
+"n": 109
+},
+{
+"source": "p",
+"target": "h",
+"right": 59,
+"n": 108
+},
+{
+"source": "tʰ",
+"target": "t",
+"right": 46,
+"n": 100
+},
+{
+"source": "pʰ",
+"target": "h",
+"right": 31,
+"n": 77
+},
+{
+"source": "kʰ",
+"target": "k",
+"right": 33,
+"n": 66
+},
+{
+"source": "n",
+"target": "n",
+"right": 30,
+"n": 39
+},
+{
+"source": "ŋ",
+"target": "g",
+"right": 28,
+"n": 34
+},
+{
+"source": "s",
+"target": "s",
+"right": 10,
+"n": 15
+},
+{
+"source": "ʦʰ",
+"target": "s",
+"right": 3,
+"n": 3
+},
+{
+"source": "ʦ",
+"target": "sy",
+"right": 1,
+"n": 1
+}
+],
+"Beijing>Go-on:rime": [
+{
+"source": "u",
+"target": "u",
+"right": 93,
+"n": 181
+},
+{
+"source": "i",
+"target": "i",
+"right": 48,
+"n": 176
+},
+{
+"source": "ian",
+"target": "en",
+"right": 115,
+"n": 127
+},
+{
+"source": "an",
+"target": "an",
+"right": 67,
+"n": 122
+},
+{
+"source": "au",
+"target": "ou",
+"right": 94,
+"n": 108
+},
+{
+"source": "iŋ",
+"target": "ou",
+"right": 88,
+"n": 88
+},
+{
+"source": "əŋ",
+"target": "ou",
+"right": 61,
+"n": 78
+},
+{
+"source": "aŋ",
+"target": "ou",
+"right": 75,
+"n": 77
+},
+{
+"source": "uŋ",
+"target": "u",
+"right": 39,
+"n": 76
+},
+{
+"source": "ai",
+"target": "ai",
+"right": 42,
+"n": 73
+},
+{
+"source": "ʅ",
+"target": "i",
+"right": 43,
+"n": 72
+},
+{
+"source": "iau",
+"target": "ou",
+"right": 61,
+"n": 69
+},
+{
+"source": "uei",
+"target": "i",
+"right": 27,
+"n": 68
+},
+{
+"source": "ɤ",
+"target": "a",
+"right": 24,
+"n": 65
+},
+{
+"source": "ou",
+"target": "u",
+"right": 53,
+"n": 64
+},
+{
+"source": "ən",
+"target": "in",
+"right": 31,
+"n": 63
+},
+{
+"source": "y",
+"target": "o",
+"right": 23,
+"n": 59
+},
+{
+"source": "a",
+"target": "ou",
+"right": 13,
+"n": 55
+},
+{
+"source": "ie",
+"target": "eti",
+"right": 16,
+"n": 52
+},
+{
+"source": "uo",
+"target": "a",
+"right": 26,
+"n": 52
+},
+{
+"source": "uan",
+"target": "an",
+"right": 30,
+"n": 48
+},
+{
+"source": "in",
+"target": "in",
+"right": 26,
+"n": 46
+},
+{
+"source": "ei",
+"target": "i",
+"right": 12,
+"n": 44
+},
+{
+"source": "iou",
+"target": "u",
+"right": 36,
+"n": 41
+},
+{
+"source": "iaŋ",
+"target": "ou",
+"right": 40,
+"n": 40
+},
+{
+"source": "uən",
+"target": "on",
+"right": 27,
+"n": 38
+},
+{
+"source": "yan",
+"target": "en",
+"right": 19,
+"n": 32
+},
+{
+"source": "ia",
+"target": "e",
+"right": 20,
+"n": 31
+},
+{
+"source": "ɿ",
+"target": "i",
+"right": 29,
+"n": 29
+},
+{
+"source": "o",
+"target": "a",
+"right": 9,
+"n": 28
+},
+{
+"source": "uaŋ",
+"target": "ou",
+"right": 27,
+"n": 27
+},
+{
+"source": "yn",
+"target": "un",
+"right": 11,
+"n": 20
+},
+{
+"source": "ua",
+"target": "e",
+"right": 11,
+"n": 18
+},
+{
+"source": "ye",
+"target": "aku",
+"right": 8,
+"n": 16
+},
+{
+"source": "uai",
+"target": "e",
+"right": 11,
+"n": 14
+},
+{
+"source": "yŋ",
+"target": "u",
+"right": 6,
+"n": 11
+},
+{
+"source": "ɚ",
+"target": "i",
+"right": 4,
+"n": 4
+},
+{
+"source": "uəŋ",
+"target": "u",
+"right": 2,
+"n": 2
+}
+],
+"Beijing>Go-on:onset": [
+{
+"source": "",
+"target": "",
+"right": 110,
+"n": 254
+},
+{
+"source": "ʨ",
+"target": "k",
+"right": 89,
+"n": 188
+},
+{
+"source": "tʂ",
+"target": "s",
+"right": 42,
+"n": 145
+},
+{
+"source": "l",
+"target": "r",
+"right": 109,
+"n": 131
+},
+{
+"source": "ɕ",
+"target": "k",
+"right": 28,
+"n": 124
+},
+{
+"source": "ʂ",
+"target": "s",
+"right": 41,
+"n": 122
+},
+{
+"source": "t",
+"target": "t",
+"right": 47,
+"n": 112
+},
+{
+"source": "p",
+"target": "h",
+"right": 59,
+"n": 111
+},
+{
+"source": "x",
+"target": "g",
+"right": 53,
+"n": 99
+},
+{
+"source": "tʰ",
+"target": "t",
+"right": 45,
+"n": 99
+},
+{
+"source": "k",
+"target": "k",
+"right": 80,
+"n": 92
+},
+{
+"source": "m",
+"target": "m",
+"right": 69,
+"n": 90
+},
+{
+"source": "ʨʰ",
+"target": "k",
+"right": 23,
+"n": 88
+},
+{
+"source": "tʂʰ",
+"target": "zy",
+"right": 24,
+"n": 82
+},
+{
+"source": "f",
+"target": "h",
+"right": 48,
+"n": 80
+},
+{
+"source": "pʰ",
+"target": "h",
+"right": 30,
+"n": 73
+},
+{
+"source": "ʦ",
+"target": "s",
+"right": 40,
+"n": 64
+},
+{
+"source": "kʰ",
+"target": "k",
+"right": 55,
+"n": 62
+},
+{
+"source": "s",
+"target": "s",
+"right": 44,
+"n": 57
+},
+{
+"source": "ʦʰ",
+"target": "s",
+"right": 30,
+"n": 47
+},
+{
+"source": "n",
+"target": "n",
+"right": 30,
+"n": 42
+},
+{
+"source": "ʐ",
+"target": "ny",
+"right": 14,
+"n": 31
+},
+{
+"source": "tʂʰu",
+"target": "s",
+"right": 7,
+"n": 21
+}
+],
+"Xiamen>Kan-on:rime": [
+{
+"source": "ɪŋ",
+"target": "ei",
+"right": 106,
+"n": 164
+},
+{
+"source": "ɔŋ",
+"target": "ou",
+"right": 137,
+"n": 141
+},
+{
+"source": "i",
+"target": "i",
+"right": 115,
+"n": 127
+},
+{
+"source": "u",
+"target": "u",
+"right": 49,
+"n": 124
+},
+{
+"source": "ɔ",
+"target": "o",
+"right": 75,
+"n": 110
+},
+{
+"source": "o",
+"target": "ou",
+"right": 51,
+"n": 98
+},
+{
+"source": "iɔŋ",
+"target": "ou",
+"right": 82,
+"n": 96
+},
+{
+"source": "uan",
+"target": "an",
+"right": 56,
+"n": 93
+},
+{
+"source": "un",
+"target": "on",
+"right": 38,
+"n": 89
+},
+{
+"source": "ɪk",
+"target": "eki",
+"right": 31,
+"n": 88
+},
+{
+"source": "ian",
+"target": "en",
+"right": 84,
+"n": 85
+},
+{
+"source": "iau",
+"target": "ou",
+"right": 68,
+"n": 71
+},
+{
+"source": "ui",
+"target": "i",
+"right": 35,
+"n": 69
+},
+{
+"source": "ai",
+"target": "ai",
+"right": 62,
+"n": 68
+},
+{
+"source": "an",
+"target": "an",
+"right": 64,
+"n": 65
+},
+{
+"source": "iu",
+"target": "uu",
+"right": 61,
+"n": 62
+},
+{
+"source": "e",
+"target": "ei",
+"right": 46,
+"n": 50
+},
+{
+"source": "a",
+"target": "a",
+"right": 40,
+"n": 48
+},
+{
+"source": "in",
+"target": "in",
+"right": 44,
+"n": 47
+},
+{
+"source": "iɔk",
+"target": "oku",
+"right": 16,
+"n": 46
+},
+{
+"source": "ɔk",
+"target": "aku",
+"right": 18,
+"n": 43
+},
+{
+"source": "am",
+"target": "an",
+"right": 40,
+"n": 41
+},
+{
+"source": "au",
+"target": "ou",
+"right": 40,
+"n": 41
+},
+{
+"source": "iam",
+"target": "en",
+"right": 33,
+"n": 37
+},
+{
+"source": "ue",
+"target": "ai",
+"right": 23,
+"n": 27
+},
+{
+"source": "im",
+"target": "in",
+"right": 25,
+"n": 25
+},
+{
+"source": "iat",
+"target": "etu",
+"right": 23,
+"n": 25
+},
+{
+"source": "uat",
+"target": "atu",
+"right": 16,
+"n": 24
+},
+{
+"source": "ia",
+"target": "a",
+"right": 20,
+"n": 23
+},
+{
+"source": "it",
+"target": "itu",
+"right": 15,
+"n": 21
+},
+{
+"source": "ut",
+"target": "utu",
+"right": 9,
+"n": 18
+},
+{
+"source": "ap",
+"target": "ou",
+"right": 14,
+"n": 16
+},
+{
+"source": "iap",
+"target": "ou",
+"right": 14,
+"n": 15
+},
+{
+"source": "ip",
+"target": "uu",
+"right": 14,
+"n": 14
+},
+{
+"source": "ua",
+"target": "a",
+"right": 11,
+"n": 14
+},
+{
+"source": "at",
+"target": "atu",
+"right": 12,
+"n": 13
+},
+{
+"source": "uai",
+"target": "ai",
+"right": 9,
+"n": 9
+},
+{
+"source": "iː",
+"target": "i",
+"right": 3,
+"n": 8
+},
+{
+"source": "ɔː",
+"target": "o",
+"right": 4,
+"n": 7
+},
+{
+"source": "uiː",
+"target": "ai",
+"right": 6,
+"n": 6
+},
+{
+"source": "ak",
+"target": "aku",
+"right": 6,
+"n": 6
+},
+{
+"source": "aŋ",
+"target": "ou",
+"right": 6,
+"n": 6
+},
+{
+"source": "aiː",
+"target": "ai",
+"right": 5,
+"n": 5
+},
+{
+"source": "auː",
+"target": "ou",
+"right": 3,
+"n": 4
+},
+{
+"source": "aʔ",
+"target": "ou",
+"right": 2,
+"n": 3
+},
+{
+"source": "iɛt",
+"target": "etu",
+"right": 2,
+"n": 2
+},
+{
+"source": "ik",
+"target": "oku",
+"right": 1,
+"n": 2
+},
+{
+"source": "oʔ",
+"target": "aku",
+"right": 2,
+"n": 2
+},
+{
+"source": "aː",
+"target": "ei",
+"right": 1,
+"n": 2
+},
+{
+"source": "auʔ",
+"target": "ou",
+"right": 1,
+"n": 2
+},
+{
+"source": "uaŋ",
+"target": "ou",
+"right": 1,
+"n": 1
+},
+{
+"source": "iauː",
+"target": "ou",
+"right": 1,
+"n": 1
+},
+{
+"source": "uaː",
+"target": "en",
+"right": 1,
+"n": 1
+},
+{
+"source": "iɔ",
+"target": "ou",
+"right": 1,
+"n": 1
+},
+{
+"source": "uŋ",
+"target": "on",
+"right": 1,
+"n": 1
+},
+{
+"source": "iak",
+"target": "aku",
+"right": 1,
+"n": 1
+},
+{
+"source": "ɿ",
+"target": "o",
+"right": 1,
+"n": 1
+},
+{
+"source": "əŋ",
+"target": "ou",
+"right": 1,
+"n": 1
+},
+{
+"source": "iuː",
+"target": "ou",
+"right": 1,
+"n": 1
+},
+{
+"source": "iaː",
+"target": "ai",
+"right": 1,
+"n": 1
+},
+{
+"source": "eʔ",
+"target": "atu",
+"right": 1,
+"n": 1
+},
+{
+"source": "iaʔ",
+"target": "eki",
+"right": 1,
+"n": 1
+}
+],
+"Xiamen>Kan-on:onset": [
+{
+"source": "s",
+"target": "s",
+"right": 157,
+"n": 250
+},
+{
+"source": "k",
+"target": "k",
+"right": 205,
+"n": 245
+},
+{
+"source": "h",
+"target": "k",
+"right": 138,
+"n": 233
+},
+{
+"source": "ʦ",
+"target": "s",
+"right": 163,
+"n": 228
+},
+{
+"source": "t",
+"target": "t",
+"right": 162,
+"n": 204
+},
+{
+"source": "",
+"target": "",
+"right": 115,
+"n": 179
+},
+{
+"source": "l",
+"target": "r",
+"right": 96,
+"n": 159
+},
+{
+"source": "p",
+"target": "h",
+"right": 123,
+"n": 130
+},
+{
+"source": "ʦʰ",
+"target": "s",
+"right": 81,
+"n": 122
+},
+{
+"source": "kʰ",
+"target": "k",
+"right": 92,
+"n": 104
+},
+{
+"source": "tʰ",
+"target": "t",
+"right": 70,
+"n": 81
+},
+{
+"source": "b",
+"target": "b",
+"right": 63,
+"n": 76
+},
+{
+"source": "pʰ",
+"target": "h",
+"right": 56,
+"n": 61
+},
+{
+"source": "g",
+"target": "g",
+"right": 39,
+"n": 48
+},
+{
+"source": "m",
+"target": "b",
+"right": 33,
+"n": 34
+},
+{
+"source": "ʣ",
+"target": "zy",
+"right": 14,
+"n": 33
+},
+{
+"source": "n",
+"target": "d",
+"right": 10,
+"n": 15
+},
+{
+"source": "ŋ",
+"target": "g",
+"right": 12,
+"n": 12
+}
+],
+"Beijing>Kan-on:rime": [
+{
+"source": "u",
+"target": "o",
+"right": 87,
+"n": 181
+},
+{
+"source": "i",
+"target": "i",
+"right": 65,
+"n": 176
+},
+{
+"source": "ian",
+"target": "en",
+"right": 106,
+"n": 127
+},
+{
+"source": "an",
+"target": "an",
+"right": 104,
+"n": 122
+},
+{
+"source": "au",
+"target": "ou",
+"right": 100,
+"n": 108
+},
+{
+"source": "iŋ",
+"target": "ei",
+"right": 78,
+"n": 88
+},
+{
+"source": "əŋ",
+"target": "ou",
+"right": 57,
+"n": 78
+},
+{
+"source": "aŋ",
+"target": "ou",
+"right": 75,
+"n": 77
+},
+{
+"source": "uŋ",
+"target": "ou",
+"right": 63,
+"n": 76
+},
+{
+"source": "ai",
+"target": "ai",
+"right": 62,
+"n": 73
+},
+{
+"source": "ʅ",
+"target": "i",
+"right": 45,
+"n": 72
+},
+{
+"source": "iau",
+"target": "ou",
+"right": 61,
+"n": 69
+},
+{
+"source": "uei",
+"target": "i",
+"right": 33,
+"n": 68
+},
+{
+"source": "ɤ",
+"target": "a",
+"right": 24,
+"n": 65
+},
+{
+"source": "ou",
+"target": "ou",
+"right": 36,
+"n": 64
+},
+{
+"source": "ən",
+"target": "in",
+"right": 32,
+"n": 63
+},
+{
+"source": "y",
+"target": "o",
+"right": 23,
+"n": 59
+},
+{
+"source": "a",
+"target": "a",
+"right": 21,
+"n": 55
+},
+{
+"source": "ie",
+"target": "etu",
+"right": 19,
+"n": 52
+},
+{
+"source": "uo",
+"target": "a",
+"right": 26,
+"n": 52
+},
+{
+"source": "uan",
+"target": "an",
+"right": 42,
+"n": 48
+},
+{
+"source": "in",
+"target": "in",
+"right": 44,
+"n": 46
+},
+{
+"source": "ei",
+"target": "ai",
+"right": 20,
+"n": 44
+},
+{
+"source": "iou",
+"target": "uu",
+"right": 40,
+"n": 41
+},
+{
+"source": "iaŋ",
+"target": "ou",
+"right": 40,
+"n": 40
+},
+{
+"source": "uən",
+"target": "on",
+"right": 25,
+"n": 38
+},
+{
+"source": "yan",
+"target": "en",
+"right": 31,
+"n": 32
+},
+{
+"source": "ia",
+"target": "a",
+"right": 19,
+"n": 31
+},
+{
+"source": "ɿ",
+"target": "i",
+"right": 29,
+"n": 29
+},
+{
+"source": "o",
+"target": "a",
+"right": 9,
+"n": 28
+},
+{
+"source": "uaŋ",
+"target": "ou",
+"right": 27,
+"n": 27
+},
+{
+"source": "yn",
+"target": "un",
+"right": 11,
+"n": 20
+},
+{
+"source": "ua",
+"target": "a",
+"right": 10,
+"n": 18
+},
+{
+"source": "ye",
+"target": "aku",
+"right": 8,
+"n": 16
+},
+{
+"source": "uai",
+"target": "ai",
+"right": 11,
+"n": 14
+},
+{
+"source": "yŋ",
+"target": "ou",
+"right": 5,
+"n": 11
+},
+{
+"source": "ɚ",
+"target": "i",
+"right": 4,
+"n": 4
+},
+{
+"source": "uəŋ",
+"target": "ou",
+"right": 2,
+"n": 2
+}
+],
+"Beijing>Kan-on:onset": [
+{
+"source": "",
+"target": "",
+"right": 116,
+"n": 254
+},
+{
+"source": "ʨ",
+"target": "k",
+"right": 115,
+"n": 188
+},
+{
+"source": "tʂ",
+"target": "s",
+"right": 55,
+"n": 145
+},
+{
+"source": "l",
+"target": "r",
+"right": 96,
+"n": 131
+},
+{
+"source": "ɕ",
+"target": "k",
+"right": 49,
+"n": 124
+},
+{
+"source": "ʂ",
+"target": "s",
+"right": 73,
+"n": 122
+},
+{
+"source": "t",
+"target": "t",
+"right": 102,
+"n": 112
+},
+{
+"source": "p",
+"target": "h",
+"right": 106,
+"n": 111
+},
+{
+"source": "x",
+"target": "k",
+"right": 99,
+"n": 99
+},
+{
+"source": "tʰ",
+"target": "t",
+"right": 92,
+"n": 99
+},
+{
+"source": "k",
+"target": "k",
+"right": 86,
+"n": 92
+},
+{
+"source": "m",
+"target": "b",
+"right": 75,
+"n": 90
+},
+{
+"source": "ʨʰ",
+"target": "k",
+"right": 37,
+"n": 88
+},
+{
+"source": "tʂʰ",
+"target": "s",
+"right": 28,
+"n": 82
+},
+{
+"source": "f",
+"target": "h",
+"right": 79,
+"n": 80
+},
+{
+"source": "pʰ",
+"target": "h",
+"right": 67,
+"n": 73
+},
+{
+"source": "ʦ",
+"target": "s",
+"right": 59,
+"n": 64
+},
+{
+"source": "kʰ",
+"target": "k",
+"right": 58,
+"n": 62
+},
+{
+"source": "s",
+"target": "s",
+"right": 49,
+"n": 57
+},
+{
+"source": "ʦʰ",
+"target": "s",
+"right": 46,
+"n": 47
+},
+{
+"source": "n",
+"target": "d",
+"right": 29,
+"n": 42
+},
+{
+"source": "ʐ",
+"target": "zy",
+"right": 17,
+"n": 31
+},
+{
+"source": "tʂʰu",
+"target": "s",
+"right": 12,
+"n": 21
+}
+],
+"Guangzhou>Vietnamese:rime": [
+{
+"source": "ou",
+"target": "ao",
+"right": 57,
+"n": 112
+},
+{
+"source": "ɪŋ",
+"target": "inh",
+"right": 61,
+"n": 108
+},
+{
+"source": "au",
+"target": "aau",
+"right": 42,
+"n": 106
+},
+{
+"source": "uŋ",
+"target": "ung",
+"right": 46,
+"n": 98
+},
+{
+"source": "i",
+"target": "i",
+"right": 51,
+"n": 91
+},
+{
+"source": "in",
+"target": "ieen",
+"right": 70,
+"n": 81
+},
+{
+"source": "an",
+"target": "aan",
+"right": 57,
+"n": 72
+},
+{
+"source": "yn",
+"target": "uyeen",
+"right": 25,
+"n": 71
+},
+{
+"source": "ɔŋ",
+"target": "ang",
+"right": 43,
+"n": 70
+},
+{
+"source": "ai",
+"target": "ee",
+"right": 53,
+"n": 69
+},
+{
+"source": "ei",
+"target": "i",
+"right": 58,
+"n": 67
+},
+{
+"source": "iu",
+"target": "ieeu",
+"right": 59,
+"n": 63
+},
+{
+"source": "œy",
+"target": "uw",
+"right": 18,
+"n": 63
+},
+{
+"source": "œŋ",
+"target": "uwowng",
+"right": 55,
+"n": 61
+},
+{
+"source": "a:n",
+"target": "an",
+"right": 47,
+"n": 60
+},
+{
+"source": "uk",
+"target": "uc",
+"right": 37,
+"n": 55
+},
+{
+"source": "ɔ",
+"target": "a",
+"right": 24,
+"n": 52
+},
+{
+"source": "a",
+"target": "a",
+"right": 40,
+"n": 50
+},
+{
+"source": "a:u",
+"target": "ao",
+"right": 37,
+"n": 44
+},
+{
+"source": "ɪk",
+"target": "ich",
+"right": 26,
+"n": 43
+},
+{
+"source": "y",
+"target": "u",
+"right": 23,
+"n": 37
+},
+{
+"source": "a:i",
+"target": "ai",
+"right": 32,
+"n": 37
+},
+{
+"source": "ɔi",
+"target": "ai",
+"right": 34,
+"n": 36
+},
+{
+"source": "im",
+"target": "ieem",
+"right": 33,
+"n": 36
+},
+{
+"source": "a:m",
+"target": "am",
+"right": 33,
+"n": 35
+},
+{
+"source": "am",
+"target": "aam",
+"right": 21,
+"n": 32
+},
+{
+"source": "u",
+"target": "u",
+"right": 17,
+"n": 32
+},
+{
+"source": "uai",
+"target": "y",
+"right": 11,
+"n": 31
+},
+{
+"source": "œn",
+"target": "uaan",
+"right": 13,
+"n": 31
+},
+{
+"source": "at",
+"target": "aat",
+"right": 17,
+"n": 28
+},
+{
+"source": "it",
+"target": "ieet",
+"right": 22,
+"n": 27
+},
+{
+"source": "ɔk",
+"target": "ac",
+"right": 24,
+"n": 26
+},
+{
+"source": "aŋ",
+"target": "awng",
+"right": 17,
+"n": 26
+},
+{
+"source": "un",
+"target": "an",
+"right": 17,
+"n": 24
+},
+{
+"source": "uan",
+"target": "oon",
+"right": 10,
+"n": 23
+},
+{
+"source": "ui",
+"target": "ooi",
+"right": 19,
+"n": 23
+},
+{
+"source": "ɛ",
+"target": "a",
+"right": 22,
+"n": 22
+},
+{
+"source": "a:k",
+"target": "ach",
+"right": 18,
+"n": 22
+},
+{
+"source": "ak",
+"target": "awc",
+"right": 14,
+"n": 18
+},
+{
+"source": "ap",
+"target": "aap",
+"right": 12,
+"n": 17
+},
+{
+"source": "a:ŋ",
+"target": "anh",
+"right": 12,
+"n": 17
+},
+{
+"source": "ɔn",
+"target": "an",
+"right": 17,
+"n": 17
+},
+{
+"source": "a:t",
+"target": "at",
+"right": 12,
+"n": 16
+},
+{
+"source": "œk",
+"target": "uwowc",
+"right": 12,
+"n": 15
+},
+{
+"source": "a:p",
+"target": "ap",
+"right": 13,
+"n": 15
+},
+{
+"source": "ip",
+"target": "ieep",
+"right": 11,
+"n": 12
+},
+{
+"source": "uɔŋ",
+"target": "ang",
+"right": 4,
+"n": 10
+},
+{
+"source": "ua:n",
+"target": "oan",
+"right": 7,
+"n": 10
+},
+{
+"source": "yt",
+"target": "uyeet",
+"right": 4,
+"n": 9
+},
+{
+"source": "uu",
+"target": "oo",
+"right": 9,
+"n": 9
+},
+{
+"source": "ua",
+"target": "oa",
+"right": 4,
+"n": 8
+},
+{
+"source": "ut",
+"target": "at",
+"right": 6,
+"n": 8
+},
+{
+"source": "œt",
+"target": "uaat",
+"right": 5,
+"n": 7
+},
+{
+"source": "uɔ",
+"target": "oa",
+"right": 5,
+"n": 7
+},
+{
+"source": "ua:i",
+"target": "oai",
+"right": 3,
+"n": 6
+},
+{
+"source": "ɛk",
+"target": "ich",
+"right": 3,
+"n": 6
+},
+{
+"source": "ŋ",
+"target": "oo",
+"right": 3,
+"n": 5
+},
+{
+"source": "uun",
+"target": "oan",
+"right": 5,
+"n": 5
+},
+{
+"source": "uat",
+"target": "aat",
+"right": 2,
+"n": 5
+},
+{
+"source": "ɛŋ",
+"target": "inh",
+"right": 4,
+"n": 5
+},
+{
+"source": "uɔk",
+"target": "oach",
+"right": 2,
+"n": 4
+},
+{
+"source": "ua:t",
+"target": "oat",
+"right": 2,
+"n": 3
+},
+{
+"source": "uaŋ",
+"target": "oanh",
+"right": 2,
+"n": 3
+},
+{
+"source": "ɔt",
+"target": "at",
+"right": 2,
+"n": 2
+},
+{
+"source": "uui",
+"target": "ooi",
+"right": 2,
+"n": 2
+},
+{
+"source": "uɪŋ",
+"target": "inh",
+"right": 2,
+"n": 2
+},
+{
+"source": "ua:k",
+"target": "oa",
+"right": 1,
+"n": 1
+},
+{
+"source": "uak",
+"target": "oawc",
+"right": 1,
+"n": 1
+},
+{
+"source": "ua:ŋ",
+"target": "oanh",
+"right": 1,
+"n": 1
+},
+{
+"source": "uut",
+"target": "oat",
+"right": 1,
+"n": 1
+},
+{
+"source": "iŋ",
+"target": "uwng",
+"right": 1,
+"n": 1
+},
+{
+"source": "o",
+"target": "a",
+"right": 1,
+"n": 1
+},
+{
+"source": "œ",
+"target": "oa",
+"right": 1,
+"n": 1
+}
+],
+"Guangzhou>Vietnamese:onset": [
+{
+"source": "ʧ",
+"target": "t",
+"right": 116,
+"n": 270
+},
+{
+"source": "k",
+"target": "c",
+"right": 91,
+"n": 222
+},
+{
+"source": "ʃ",
+"target": "th",
+"right": 83,
+"n": 211
+},
+{
+"source": "j",
+"target": "d",
+"right": 49,
+"n": 180
+},
+{
+"source": "ʧʰ",
+"target": "th",
+"right": 49,
+"n": 180
+},
+{
+"source": "h",
+"target": "h",
+"right": 83,
+"n": 134
+},
+{
+"source": "l",
+"target": "l",
+"right": 128,
+"n": 131
+},
+{
+"source": "t",
+"target": "dd",
+"right": 108,
+"n": 112
+},
+{
+"source": "f",
+"target": "ph",
+"right": 78,
+"n": 112
+},
+{
+"source": "",
+"target": "h",
+"right": 41,
+"n": 110
+},
+{
+"source": "m",
+"target": "m",
+"right": 84,
+"n": 109
+},
+{
+"source": "p",
+"target": "b",
+"right": 89,
+"n": 108
+},
+{
+"source": "tʰ",
+"target": "th",
+"right": 50,
+"n": 100
+},
+{
+"source": "pʰ",
+"target": "b",
+"right": 41,
+"n": 77
+},
+{
+"source": "kʰ",
+"target": "kh",
+"right": 26,
+"n": 66
+},
+{
+"source": "n",
+"target": "n",
+"right": 36,
+"n": 39
+},
+{
+"source": "ŋ",
+"target": "ng",
+"right": 21,
+"n": 34
+},
+{
+"source": "s",
+"target": "t",
+"right": 10,
+"n": 15
+},
+{
+"source": "ʦʰ",
+"target": "x",
+"right": 2,
+"n": 3
+},
+{
+"source": "ʦ",
+"target": "ch",
+"right": 1,
+"n": 1
+}
+],
+"Beijing>Vietnamese:rime": [
+{
+"source": "u",
+"target": "oo",
+"right": 70,
+"n": 181
+},
+{
+"source": "i",
+"target": "i",
+"right": 51,
+"n": 176
+},
+{
+"source": "ian",
+"target": "ieen",
+"right": 64,
+"n": 127
+},
+{
+"source": "an",
+"target": "an",
+"right": 61,
+"n": 122
+},
+{
+"source": "au",
+"target": "ao",
+"right": 83,
+"n": 108
+},
+{
+"source": "iŋ",
+"target": "inh",
+"right": 56,
+"n": 88
+},
+{
+"source": "əŋ",
+"target": "awng",
+"right": 22,
+"n": 78
+},
+{
+"source": "aŋ",
+"target": "uwowng",
+"right": 35,
+"n": 77
+},
+{
+"source": "uŋ",
+"target": "oong",
+"right": 35,
+"n": 76
+},
+{
+"source": "ai",
+"target": "ai",
+"right": 62,
+"n": 73
+},
+{
+"source": "ʅ",
+"target": "i",
+"right": 38,
+"n": 72
+},
+{
+"source": "iau",
+"target": "ieeu",
+"right": 47,
+"n": 69
+},
+{
+"source": "uei",
+"target": "uy",
+"right": 22,
+"n": 68
+},
+{
+"source": "ɤ",
+"target": "a",
+"right": 20,
+"n": 65
+},
+{
+"source": "ou",
+"target": "aau",
+"right": 35,
+"n": 64
+},
+{
+"source": "ən",
+"target": "aan",
+"right": 36,
+"n": 63
+},
+{
+"source": "y",
+"target": "uw",
+"right": 22,
+"n": 59
+},
+{
+"source": "a",
+"target": "a",
+"right": 20,
+"n": 55
+},
+{
+"source": "ie",
+"target": "ieet",
+"right": 16,
+"n": 52
+},
+{
+"source": "uo",
+"target": "oa",
+"right": 15,
+"n": 52
+},
+{
+"source": "uan",
+"target": "oan",
+"right": 30,
+"n": 48
+},
+{
+"source": "in",
+"target": "aan",
+"right": 29,
+"n": 46
+},
+{
+"source": "ei",
+"target": "ooi",
+"right": 14,
+"n": 44
+},
+{
+"source": "iou",
+"target": "uwu",
+"right": 26,
+"n": 41
+},
+{
+"source": "iaŋ",
+"target": "uwowng",
+"right": 32,
+"n": 40
+},
+{
+"source": "uən",
+"target": "oon",
+"right": 24,
+"n": 38
+},
+{
+"source": "yan",
+"target": "uyeen",
+"right": 11,
+"n": 32
+},
+{
+"source": "ia",
+"target": "a",
+"right": 18,
+"n": 31
+},
+{
+"source": "ɿ",
+"target": "uw",
+"right": 27,
+"n": 29
+},
+{
+"source": "o",
+"target": "a",
+"right": 10,
+"n": 28
+},
+{
+"source": "uaŋ",
+"target": "ang",
+"right": 10,
+"n": 27
+},
+{
+"source": "yn",
+"target": "aan",
+"right": 10,
+"n": 20
+},
+{
+"source": "ua",
+"target": "oa",
+"right": 8,
+"n": 18
+},
+{
+"source": "ye",
+"target": "uwowc",
+"right": 4,
+"n": 16
+},
+{
+"source": "uai",
+"target": "oai",
+"right": 5,
+"n": 14
+},
+{
+"source": "yŋ",
+"target": "ung",
+"right": 8,
+"n": 11
+},
+{
+"source": "ɚ",
+"target": "i",
+"right": 4,
+"n": 4
+},
+{
+"source": "uəŋ",
+"target": "ung",
+"right": 1,
+"n": 2
+}
+],
+"Beijing>Vietnamese:onset": [
+{
+"source": "",
+"target": "",
+"right": 75,
+"n": 254
+},
+{
+"source": "ʨ",
+"target": "t",
+"right": 47,
+"n": 188
+},
+{
+"source": "tʂ",
+"target": "tr",
+"right": 72,
+"n": 145
+},
+{
+"source": "l",
+"target": "l",
+"right": 128,
+"n": 131
+},
+{
+"source": "ɕ",
+"target": "h",
+"right": 59,
+"n": 124
+},
+{
+"source": "ʂ",
+"target": "th",
+"right": 75,
+"n": 122
+},
+{
+"source": "t",
+"target": "dd",
+"right": 107,
+"n": 112
+},
+{
+"source": "p",
+"target": "b",
+"right": 93,
+"n": 111
+},
+{
+"source": "x",
+"target": "h",
+"right": 96,
+"n": 99
+},
+{
+"source": "tʰ",
+"target": "th",
+"right": 48,
+"n": 99
+},
+{
+"source": "k",
+"target": "c",
+"right": 58,
+"n": 92
+},
+{
+"source": "m",
+"target": "m",
+"right": 83,
+"n": 90
+},
+{
+"source": "ʨʰ",
+"target": "kh",
+"right": 27,
+"n": 88
+},
+{
+"source": "tʂʰ",
+"target": "s",
+"right": 27,
+"n": 82
+},
+{
+"source": "f",
+"target": "ph",
+"right": 78,
+"n": 80
+},
+{
+"source": "pʰ",
+"target": "b",
+"right": 36,
+"n": 73
+},
+{
+"source": "ʦ",
+"target": "t",
+"right": 57,
+"n": 64
+},
+{
+"source": "kʰ",
+"target": "kh",
+"right": 52,
+"n": 62
+},
+{
+"source": "s",
+"target": "t",
+"right": 47,
+"n": 57
+},
+{
+"source": "ʦʰ",
+"target": "th",
+"right": 23,
+"n": 47
+},
+{
+"source": "n",
+"target": "n",
+"right": 35,
+"n": 42
+},
+{
+"source": "ʐ",
+"target": "nh",
+"right": 28,
+"n": 31
+},
+{
+"source": "tʂʰu",
+"target": "x",
+"right": 8,
+"n": 21
+}
+]
+}

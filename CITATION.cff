@@ -1,0 +1,34 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite the preprint and this repository."
+title: "Is Cantonese the best key to Sino-Korean, Sino-Japanese and Sino-Vietnamese readings? A held-out test of 39 Chinese varieties (code and data)"
+type: dataset
+authors:
+  - family-names: Pang
+    given-names: Peter
+    affiliation: "Independent Researcher, Hong Kong"
+    orcid: "https://orcid.org/0009-0006-5503-0604"
+version: "1.0.0"
+date-released: "2026-12-07"
+doi: 10.5281/zenodo.24923222
+repository-code: "https://github.com/chessy795/sino-xenic-readings"
+license: MIT
+keywords:
+  - "Sino-Xenic"
+  - "Sino-Korean"
+  - "Go-on"
+  - "Kan-on"
+  - "Sino-Vietnamese"
+  - "Chinese dialects"
+  - "Cantonese"
+  - "Southern Min"
+  - "Middle Chinese"
+  - "sound correspondences"
+preferred-citation:
+  type: article
+  title: "Is Cantonese the best key to Sino-Korean, Sino-Japanese and Sino-Vietnamese readings? A held-out test of 39 Chinese varieties"
+  authors:
+    - family-names: Pang
+      given-names: Peter
+      orcid: "https://orcid.org/0009-0006-5503-0604"
+  year: 2026
+  status: preprint
