@@ -2,25 +2,17 @@
 
 ### 4.1 What the ranking says
 
-For a learner who already reads characters in one Chinese variety and wants to guess the Sino-Korean, Sino-Japanese or Sino-Vietnamese reading, the answer is fairly simple. Cantonese (Guangzhou) and literary Southern Min (Xiamen) share the lead for every target, with Hakka (Meixian) close behind, and in the wide panel the Yue and Pinghua varieties of Guangxi join them. Standard Mandarin is about 5 to 10 points worse.
+*A southern head start, of modest size.* For a learner who already reads characters in one Chinese variety and wants to guess the Sino-Korean, Sino-Japanese or Sino-Vietnamese reading, the answer is fairly simple. Cantonese (Guangzhou) and literary Southern Min (Xiamen) share the lead for every target, with Hakka (Meixian) close behind, and in the wide panel the Yue and Pinghua varieties of Guangxi join them. Standard Mandarin is about 5 to 10 points worse. The lead is concentrated where Mandarin has lost the Middle Chinese stop and *-m* codas that all three Sino-Xenic layers kept, and on the other syllables the dialects are close.
 
-The lead is concentrated where Mandarin has lost the Middle Chinese stop and *-m* codas that all three Sino-Xenic layers kept, and on the other syllables the dialects are close.
-
-Two dialects together are a much better key than either alone, and literary Xiamen belongs in the best pair for every target.
-
-The exact order inside the leading group is not stable. It changes with the fold assignment and with the data source, so we do not name a single winner.
+*A second variety is worth more than the right first one.* Two dialects together are a much better key than either alone, and literary Xiamen belongs in the best pair for every target. The exact order inside the leading group is not stable, since it changes with the fold assignment and with the data source, so we do not name a single winner.
 
 ### 4.2 Shared retention and donor affinity
 
-Our results support the reading of Eom (2005, 2024) and Qian (2018). The southern dialects predict the Sino-Xenic readings well because they keep contrasts that Middle Chinese had and the borrowed readings also kept, and the results give no sign that they do so by continuing the donor variety.
+*The head start is inherited, as far as this test can see.* Our results support the reading of Eom (2005, 2024) and Qian (2018). The southern dialects predict the Sino-Xenic readings well because they keep contrasts that Middle Chinese had and the borrowed readings also kept, and the results give no sign that they do so by continuing the donor variety.
 
-The *Qieyun* class label, a list of categories with no modern pronunciation at all, is a better key than any modern dialect. Adding a dialect to the label adds little, typically 1–3 points after calibration, and about as much from Beijing as from Guangzhou. Literary Xiamen, which adds up to 5 points, is the exception.
+The *Qieyun* class label, a list of categories with no modern pronunciation at all, is a better key than any modern dialect. Adding a dialect to the label adds little, typically 1–3 points after calibration, and about as much from Beijing as from Guangzhou. Literary Xiamen, which adds up to 5 points, is the exception. The coda analysis shows which contrasts matter. Mandarin's high overall retention of Middle Chinese initials and tones does not help it where the targets depend on the codas.
 
-The coda analysis shows which contrasts matter. Mandarin's high overall retention of Middle Chinese initials and tones does not help it where the targets depend on the codas.
-
-The one place where a donor signal might have shown is Go-on, whose Jiangnan origin is widely accepted. Wu dialects do rank much higher for Go-on than for Kan-on, but once the label is in the model, the Wu lean is no longer detectable within about 1–2 points. The Wu dialects and Go-on share old contrasts, and we found no sign that they share later innovations.
-
-This does not rule out donor affinity. Conditioning on the *Qieyun* label tests only signal beyond its categories, and the classic Go-on diagnostics (voiced obstruents, nasal initials) are already *Qieyun* categories. A sharper test would use a reconstruction of early Wu, characters whose Go-on reading departs from the *Qieyun* category, or the historical-kana targets. The same applies to the Guangxi lead for Sino-Vietnamese, in the region that borders the Red River delta (Phan 2025).
+*Go-on and the Wu dialects.* The one place where a donor signal might have shown is Go-on, whose Jiangnan origin is widely accepted. Wu dialects do rank much higher for Go-on than for Kan-on, but once the label is in the model, the Wu lean is no longer detectable within about 1–2 points. The Wu dialects and Go-on share old contrasts, and we found no sign that they share later innovations. This does not rule out donor affinity. Conditioning on the *Qieyun* label tests only signal beyond its categories, and the classic Go-on diagnostics (voiced obstruents, nasal initials) are already *Qieyun* categories. A sharper test would use a reconstruction of early Wu, characters whose Go-on reading departs from the *Qieyun* category, or the historical-kana targets. The same applies to the Guangxi lead for Sino-Vietnamese, in the region that borders the Red River delta (Phan 2025).
 
 ### 4.3 What a learner should use
 
@@ -43,7 +35,7 @@ Where a reconstruction or the *Qieyun* categories are at hand, as in dictionarie
 
 To our knowledge, this is the first study to compare 39 modern Chinese varieties, singly and in pairs, as out-of-sample keys to all three Sino-Xenic reading systems at once, with Go-on and Kan-on separated. It uses two predictors and a chance-corrected information measure under phonetic-family holdout, and separates Middle Chinese retention from signal beyond the *Qieyun* categories.
 
-The question was how much better a southern variety is than Mandarin as a guide, for which target, and which variety. Cantonese and literary Southern Min are the best single keys to all four targets, with Guangxi Yue and Pinghua close or ahead for Sino-Vietnamese, and they beat Mandarin by about 5–10 points, mostly on stop- and *-m*-final syllables. The *Qieyun* categories beat every dialect, and modern dialects add little to them, so predictability mainly reflects shared retention of Middle Chinese contrasts. Once the *Qieyun* categories are controlled, we find little additional signal from any variety. This test cannot see donor features that the *Qieyun* categories already record, and the Guangxi lead for Sino-Vietnamese deserves a targeted test on characters whose readings depart from those categories.
+The question was how large a head start a southern variety gives over Mandarin, for which target, and from which variety. Cantonese and literary Southern Min are the best single keys to all four targets, with Guangxi Yue and Pinghua close or ahead for Sino-Vietnamese, and they beat Mandarin by about 5–10 points, mostly on stop- and *-m*-final syllables. The *Qieyun* categories beat every dialect, and modern dialects add little to them, so predictability mainly reflects shared retention of Middle Chinese contrasts. Once the *Qieyun* categories are controlled, we find little additional signal from any variety. This test cannot see donor features that the *Qieyun* categories already record, and the Guangxi lead for Sino-Vietnamese deserves a targeted test on characters whose readings depart from those categories. The southern head start that learners describe is real and modest, a second variety adds more than the choice of the first, and both come from what Middle Chinese left in each place.
 
 
 ## Data and code availability
