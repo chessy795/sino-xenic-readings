@@ -3,7 +3,7 @@
 Code for the paper in `paper/draft.md`. Every number in the paper comes from `RESULTS.md`, which `code/make_report.py` writes. Do not edit `RESULTS.md` by hand.
 
 **Links**
-- Preprint (PsyArXiv): DOI to be added
+- Preprint (Zenodo): https://doi.org/10.5281/zenodo.24924509
 - Archived release (Zenodo): https://doi.org/10.5281/zenodo.24923222
 - Author: Peter Pang, Independent Researcher, Hong Kong, ORCID [0009-0006-5503-0604](https://orcid.org/0009-0006-5503-0604)
 
